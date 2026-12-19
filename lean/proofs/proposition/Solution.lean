@@ -1531,7 +1531,7 @@ private lemma det_Vmat_mul (k n : ℕ) (hk : 0 < k) :
     ring
   rw [hTL, hBR]
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro k n hk
   have hmain := hankel_mul_Vmat_zero k ((k + 1) * n)
   have hV0 := det_Vmat_mul k 0 hk
